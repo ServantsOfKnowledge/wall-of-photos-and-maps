@@ -1,1 +1,130 @@
-{}
+{
+"aif": {
+"from": "https://arabimagefoundation.org/sites/default/files/logowhite_1.png",
+"src": "assets/logos/aif.png"
+},
+"alkazi": {
+"from": "https://icons.duckduckgo.com/ip3/alkazifoundation.org.ico",
+"src": "assets/logos/alkazi.png"
+},
+"bl-maps": {
+"from": "https://www.bl.uk/favicon.ico?favicon.3in-xa4kp2z8f.ico",
+"src": "assets/logos/bl-maps.ico"
+},
+"bnf-maps": {
+"from": "https://www.bnf.fr/themes/custom/bnfsi/favicon.ico",
+"src": "assets/logos/bnf-maps.ico"
+},
+"ccp": {
+"from": "https://wpu.arts.arizona.edu/wp-content/uploads/sites/8/2024/06/UA-BlockA-SiteIcon.png",
+"src": "assets/logos/ccp.png"
+},
+"charleroi": {
+"from": "https://www.museephoto.be/uploads/favicon/favicon.ico",
+"src": "assets/logos/charleroi.ico"
+},
+"deendayal": {
+"from": "https://ignca.gov.in/wp-content/uploads/2022/01/favicon.ico",
+"src": "assets/logos/deendayal.ico"
+},
+"eastman": {
+"from": "https://icons.duckduckgo.com/ip3/www.eastman.org.ico",
+"src": "assets/logos/eastman.png"
+},
+"elysee": {
+"from": "https://elysee.ch/apple-touch-icon.png",
+"src": "assets/logos/elysee.png"
+},
+"fox-talbot": {
+"from": "https://static.nationaltrust.org.uk/nt-front-end/images/apple-touch-icon.png",
+"src": "assets/logos/fox-talbot.png"
+},
+"gsi": {
+"from": "https://icons.duckduckgo.com/ip3/www.gsi.go.jp.ico",
+"src": "assets/logos/gsi.ico"
+},
+"icgc": {
+"from": "https://www.icgc.cat:443/themes/custom/icgc_web/favicon.ico",
+"src": "assets/logos/icgc.ico"
+},
+"icp": {
+"from": "https://www.icp.org/themes/custom/icp_redesign/assets/favicon/apple-touch-icon.png",
+"src": "assets/logos/icp.png"
+},
+"ims": {
+"from": "https://ims.com.br/wp-content/uploads/2025/03/cropped-512x512-1-180x180.png",
+"src": "assets/logos/ims.png"
+},
+"kahn": {
+"from": "https://icons.duckduckgo.com/ip3/albert-kahn.hauts-de-seine.fr.ico",
+"src": "assets/logos/kahn.ico"
+},
+"loc-maps": {
+"from": "https://icons.duckduckgo.com/ip3/www.loc.gov.ico",
+"src": "assets/logos/loc-maps.ico"
+},
+"map-blr": {
+"from": "https://map-india.org/wp-content/uploads/2023/01/favicon-new.png",
+"src": "assets/logos/map-blr.png"
+},
+"museo-camera": {
+"from": "https://www.museocamera.org/assets/images/fav.png",
+"src": "assets/logos/museo-camera.png"
+},
+"nfm": {
+"from": "https://nederlandsfotomuseum.nl/wp-content/uploads/2025/11/cropped-fav-icon-NFM-180x180.png",
+"src": "assets/logos/nfm.png"
+},
+"nla-maps": {
+"from": "https://www.library.gov.au/themes/custom/nla/favicon.ico",
+"src": "assets/logos/nla-maps.ico"
+},
+"npl": {
+"from": "https://nepalpicturelibrary.org/wp-content/themes/npl/images/favicon.ico",
+"src": "assets/logos/npl.ico"
+},
+"onb-globes": {
+"from": "https://icons.duckduckgo.com/ip3/www.onb.ac.at.ico",
+"src": "assets/logos/onb-globes.ico"
+},
+"os": {
+"from": "https://www.ordnancesurvey.co.uk/_siL0TA_29699e81-e97e-4f00-bd72-7311f66d43a3/static-assets/assets/icons/apple-touch-icon.png",
+"src": "assets/logos/os.png"
+},
+"osher": {
+"from": "https://oshermaps.org/wp-content/uploads/2018/07/cropped-favicon-180x180.png",
+"src": "assets/logos/osher.png"
+},
+"rgs": {
+"from": "https://www.rgs.org/SiteFiles/next-gen/public/favicons/apple-touch-icon.png",
+"src": "assets/logos/rgs.png"
+},
+"rumsey": {
+"from": "https://www.davidrumsey.com/favicon.png",
+"src": "assets/logos/rumsey.png"
+},
+"sbb-maps": {
+"from": "https://staatsbibliothek-berlin.de/favicon.ico",
+"src": "assets/logos/sbb-maps.ico"
+},
+"sl-survey": {
+"from": "https://survey.gov.lk/sdweb/img/sdlogo_icon.png",
+"src": "assets/logos/sl-survey.png"
+},
+"soi": {
+"from": "https://surveyofindia.gov.in/favicon.ico",
+"src": "assets/logos/soi.ico"
+},
+"topmuseum": {
+"from": "https://topmuseum.jp/common/image/favicon.ico",
+"src": "assets/logos/topmuseum.ico"
+},
+"usgs": {
+"from": "https://www.usgs.gov/themes/custom/usgs_tantalum/favicon.ico",
+"src": "assets/logos/usgs.ico"
+},
+"vatican-maps": {
+"from": "https://icons.duckduckgo.com/ip3/www.museivaticani.va.ico",
+"src": "assets/logos/vatican-maps.ico"
+}
+}
