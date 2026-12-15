@@ -23,6 +23,10 @@
 "from": "https://www.museephoto.be/uploads/favicon/favicon.ico",
 "src": "assets/logos/charleroi.ico"
 },
+"cpf": {
+"from": "https://cpf.pt/wp-content/uploads/2021/09/cropped-CPFSiglasQuadrado-1-180x180.png",
+"src": "assets/logos/cpf.png"
+},
 "deendayal": {
 "from": "https://ignca.gov.in/wp-content/uploads/2022/01/favicon.ico",
 "src": "assets/logos/deendayal.ico"
@@ -40,8 +44,8 @@
 "src": "assets/logos/fox-talbot.png"
 },
 "gsi": {
-"from": "https://icons.duckduckgo.com/ip3/www.gsi.go.jp.ico",
-"src": "assets/logos/gsi.ico"
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%E5%9B%BD%E5%9C%9F%E5%9C%B0%E7%90%86%E9%99%A2.svg/330px-%E5%9B%BD%E5%9C%9F%E5%9C%B0%E7%90%86%E9%99%A2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/gsi.png"
 },
 "icgc": {
 "from": "https://www.icgc.cat:443/themes/custom/icgc_web/favicon.ico",
@@ -50,6 +54,10 @@
 "icp": {
 "from": "https://www.icp.org/themes/custom/icp_redesign/assets/favicon/apple-touch-icon.png",
 "src": "assets/logos/icp.png"
+},
+"ign-es": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Logotipo_del_Instituto_Geogr%C3%A1fico_Nacional.png/330px-Logotipo_del_Instituto_Geogr%C3%A1fico_Nacional.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/ign-es.png"
 },
 "ims": {
 "from": "https://ims.com.br/wp-content/uploads/2025/03/cropped-512x512-1-180x180.png",
@@ -84,7 +92,7 @@
 "src": "assets/logos/npl.ico"
 },
 "onb-globes": {
-"from": "https://icons.duckduckgo.com/ip3/www.onb.ac.at.ico",
+"from": "https://www.onb.ac.at/favicon.ico",
 "src": "assets/logos/onb-globes.ico"
 },
 "os": {
@@ -120,11 +128,15 @@
 "src": "assets/logos/topmuseum.ico"
 },
 "usgs": {
-"from": "https://www.usgs.gov/themes/custom/usgs_tantalum/favicon.ico",
-"src": "assets/logos/usgs.ico"
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/USGS_logo_green.svg/330px-USGS_logo_green.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/usgs.png"
 },
 "vatican-maps": {
 "from": "https://icons.duckduckgo.com/ip3/www.museivaticani.va.ico",
 "src": "assets/logos/vatican-maps.ico"
+},
+"winterthur": {
+"from": "https://icons.duckduckgo.com/ip3/www.fotomuseum.ch.ico",
+"src": "assets/logos/winterthur.ico"
 }
 }
