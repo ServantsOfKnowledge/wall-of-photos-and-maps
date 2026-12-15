@@ -49,7 +49,7 @@ WALLS = {
         'museum_name': r'folk|folclor|volkskund|ethnograph|ethnolog|open[- ]air|freilicht|skansen|minka|village museum|heritage village|janapada|lok ?kala|tribal|indigen|oral|language|dialect|sound|music|song|tradition|peasant|bauern|paysan',
     },
     'photomaps': {
-        'roots': ['photographic archive', 'photo archive', 'photograph collection', 'photography museum', 'museum of photography', 'photographic studio',
+        'roots': ['photographic archive', 'photo archive', 'photography museum', 'museum of photography', 'photographic studio',
                   'map collection', 'map library', 'cartographic archive', 'map museum', 'national mapping agency', 'mapping agency', 'cartographic institute'],
         # Wikidata search phrases: an item found this way joins only if its name says photo, picture, map, cartography or survey.
         'search': ['photo archive', 'photographic archive', 'photographic collection', 'picture archive', 'Fotoarchiv', 'Bildarchiv', 'phototheque', 'fototeca',
