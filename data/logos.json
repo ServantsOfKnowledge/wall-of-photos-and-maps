@@ -24,7 +24,7 @@
 "src": "assets/logos/charleroi.ico"
 },
 "cpf": {
-"from": "https://cpf.pt/wp-content/uploads/2021/09/cropped-CPFSiglasQuadrado-1-180x180.png",
+"from": "https://icons.duckduckgo.com/ip3/cpf.pt.ico",
 "src": "assets/logos/cpf.png"
 },
 "deendayal": {
@@ -36,7 +36,7 @@
 "src": "assets/logos/eastman.png"
 },
 "elysee": {
-"from": "https://elysee.ch/apple-touch-icon.png",
+"from": "https://icons.duckduckgo.com/ip3/elysee.ch.ico",
 "src": "assets/logos/elysee.png"
 },
 "fox-talbot": {
@@ -92,7 +92,7 @@
 "src": "assets/logos/npl.ico"
 },
 "onb-globes": {
-"from": "https://www.onb.ac.at/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.onb.ac.at.ico",
 "src": "assets/logos/onb-globes.ico"
 },
 "os": {
@@ -132,7 +132,7 @@
 "src": "assets/logos/usgs.png"
 },
 "vatican-maps": {
-"from": "https://www.museivaticani.va/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.museivaticani.va.ico",
 "src": "assets/logos/vatican-maps.ico"
 },
 "winterthur": {
