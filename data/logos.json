@@ -16,7 +16,7 @@
 "src": "assets/logos/bnf-maps.ico"
 },
 "ccp": {
-"from": "https://wpu.arts.arizona.edu/wp-content/uploads/sites/8/2024/06/UA-BlockA-SiteIcon.png",
+"from": "https://icons.duckduckgo.com/ip3/ccp.arizona.edu.ico",
 "src": "assets/logos/ccp.png"
 },
 "charleroi": {
@@ -24,7 +24,7 @@
 "src": "assets/logos/charleroi.ico"
 },
 "cpf": {
-"from": "https://icons.duckduckgo.com/ip3/cpf.pt.ico",
+"from": "https://cpf.pt/wp-content/uploads/2021/09/cropped-CPFSiglasQuadrado-1-180x180.png",
 "src": "assets/logos/cpf.png"
 },
 "deendayal": {
@@ -36,7 +36,7 @@
 "src": "assets/logos/eastman.png"
 },
 "elysee": {
-"from": "https://icons.duckduckgo.com/ip3/elysee.ch.ico",
+"from": "https://elysee.ch/apple-touch-icon.png",
 "src": "assets/logos/elysee.png"
 },
 "fox-talbot": {
@@ -92,11 +92,11 @@
 "src": "assets/logos/npl.ico"
 },
 "onb-globes": {
-"from": "https://icons.duckduckgo.com/ip3/www.onb.ac.at.ico",
+"from": "https://www.onb.ac.at/favicon.ico",
 "src": "assets/logos/onb-globes.ico"
 },
 "os": {
-"from": "https://www.ordnancesurvey.co.uk/_siL0TA_29699e81-e97e-4f00-bd72-7311f66d43a3/static-assets/assets/icons/apple-touch-icon.png",
+"from": "https://www.ordnancesurvey.co.uk/_siL0TA_c31a7857-5d86-4c17-a65f-24f4bb88348d/static-assets/assets/icons/apple-touch-icon.png",
 "src": "assets/logos/os.png"
 },
 "osher": {
